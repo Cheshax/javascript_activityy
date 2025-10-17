@@ -9,96 +9,96 @@ question: "Which is the strict equality operator?",
 options: ["==", "=", "===", "!="],
 correct: 2
 },
-// {
-// question: "What is the purpose of a for loop?",
-// options: ["To declare variables", "To repeat code a set number of times", "To handle events", "To style elements"],
-// correct: 1
-// },
-// {
-// question: "How do you select an element by ID in the DOM?",
-// options: ["querySelector", "getElementById", "createElement", "appendChild"],
-// correct: 1
-// },
-// {
-// question: "What is the difference between 'null' and 'undefined'?",
-// options: ["They are exactly the same", "Null is assigned, undefined is not assigned", "Undefined is a type, null is not", "Null is a number, undefined is a string"],
-// correct: 1
-// },
-// {
-// question: "Which method adds an element at the end of an array?",
-// options: ["unshift()", "push()", "pop()", "shift()"],
-// correct: 1
-// },
-// {
-// question: "What does JSON stand for?",
-// options: ["JavaScript Object Notation", "JavaScript Online Navigation", "Java Standard Object Network", "JavaScript Oriented Notation"],
-// correct: 0
-// },
-// {
-// question: "What is the purpose of 'use strict'?",
-// options: ["To make code run faster", "To enforce stricter parsing and error handling", "To include external libraries", "To make variables global"],
-// correct: 1
-// },
-// {
-// question: "Which operator is used for exponentiation?",
-// options: ["^", "**", "^^", "##"],
-// correct: 1
-// },
-// {
-// question: "What is the correct way to check if a variable is an array?",
-// options: ["typeof arr", "arr.isArray()", "Array.isArray(arr)", "arr instanceof Array"],
-// correct: 2
-// },
-// {
-// question: "How do you declare an arrow function?",
-// options: ["function => {}", "=> function {}", "() => {}", "function() =>"],
-// correct: 2
-// },
-// {
-// question: "What does the 'this' keyword refer to in an arrow function?",
-// options: ["Global object", "Parent function's context", "Window object", "The function itself"],
-// correct: 1
-// },
-// {
-// question: "Which method is used to remove the last element from an array?",
-// options: ["pop()", "shift()", "splice()", "slice()"],
-// correct: 0
-// },
-// {
-// question: "What is event bubbling?",
-// options: ["Creating multiple events", "Event propagation from child to parent", "Creating event listeners", "Removing event listeners"],
-// correct: 1
-// },
-// {
-// question: "How do you convert a string to a number in JavaScript?",
-// options: ["toString()", "parseInt()", "String()", "Number()"],
-// correct: 3
-// },
-// {
-// question: "What is the purpose of setTimeout()?",
-// options: ["Stop code execution", "Execute code after a delay", "Execute code immediately", "Clear all timers"],
-// correct: 1
-// },
-// {
-// question: "Which method is used to join array elements into a string?",
-// options: ["concat()", "join()", "split()", "slice()"],
-// correct: 1
-// },
-// {
-// question: "What is the result of 3 + '3' in JavaScript?",
-// options: ["6", "33", "Error", "undefined"],
-// correct: 1
-// },
-// {
-// question: "How do you check if a property exists in an object?",
-// options: ["hasOwnProperty()", "exists()", "includes()", "contains()"],
-// correct: 0
-// },
-// {
-// question: "What is the purpose of the async/await keywords?",
-// options: ["To create loops", "To handle promises more elegantly", "To declare variables", "To create objects"],
-// correct: 1
-// }
+{
+question: "What is the purpose of a for loop?",
+options: ["To declare variables", "To repeat code a set number of times", "To handle events", "To style elements"],
+correct: 1
+},
+{
+question: "How do you select an element by ID in the DOM?",
+options: ["querySelector", "getElementById", "createElement", "appendChild"],
+correct: 1
+},
+{
+question: "What is the difference between 'null' and 'undefined'?",
+options: ["They are exactly the same", "Null is assigned, undefined is not assigned", "Undefined is a type, null is not", "Null is a number, undefined is a string"],
+correct: 1
+},
+{
+question: "Which method adds an element at the end of an array?",
+options: ["unshift()", "push()", "pop()", "shift()"],
+correct: 1
+},
+{
+question: "What does JSON stand for?",
+options: ["JavaScript Object Notation", "JavaScript Online Navigation", "Java Standard Object Network", "JavaScript Oriented Notation"],
+correct: 0
+},
+{
+question: "What is the purpose of 'use strict'?",
+options: ["To make code run faster", "To enforce stricter parsing and error handling", "To include external libraries", "To make variables global"],
+correct: 1
+},
+{
+question: "Which operator is used for exponentiation?",
+options: ["^", "**", "^^", "##"],
+correct: 1
+},
+{
+question: "What is the correct way to check if a variable is an array?",
+options: ["typeof arr", "arr.isArray()", "Array.isArray(arr)", "arr instanceof Array"],
+correct: 2
+},
+{
+question: "How do you declare an arrow function?",
+options: ["function => {}", "=> function {}", "() => {}", "function() =>"],
+correct: 2
+},
+{
+question: "What does the 'this' keyword refer to in an arrow function?",
+options: ["Global object", "Parent function's context", "Window object", "The function itself"],
+correct: 1
+},
+{
+question: "Which method is used to remove the last element from an array?",
+options: ["pop()", "shift()", "splice()", "slice()"],
+correct: 0
+},
+{
+question: "What is event bubbling?",
+options: ["Creating multiple events", "Event propagation from child to parent", "Creating event listeners", "Removing event listeners"],
+correct: 1
+},
+{
+question: "How do you convert a string to a number in JavaScript?",
+options: ["toString()", "parseInt()", "String()", "Number()"],
+correct: 3
+},
+{
+question: "What is the purpose of setTimeout()?",
+options: ["Stop code execution", "Execute code after a delay", "Execute code immediately", "Clear all timers"],
+correct: 1
+},
+{
+question: "Which method is used to join array elements into a string?",
+options: ["concat()", "join()", "split()", "slice()"],
+correct: 1
+},
+{
+question: "What is the result of 3 + '3' in JavaScript?",
+options: ["6", "33", "Error", "undefined"],
+correct: 1
+},
+{
+question: "How do you check if a property exists in an object?",
+options: ["hasOwnProperty()", "exists()", "includes()", "contains()"],
+correct: 0
+},
+{
+question: "What is the purpose of the async/await keywords?",
+options: ["To create loops", "To handle promises more elegantly", "To declare variables", "To create objects"],
+correct: 1
+}
 ];
 let currentQuestion = 0;
 let score = 0;
